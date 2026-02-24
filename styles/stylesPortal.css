@@ -1,0 +1,315 @@
+/* =========================
+   RESET BASE
+   ========================= */
+
+#portal-adm {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #2c3e50;
+}
+
+
+/* =========================
+   NAVBAR
+   ========================= */
+
+#portal-adm .adm-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #435ebe, #5f7cff);
+    color: white;
+    padding: 0 30px;
+    height: 70px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    position: relative;
+    z-index: 10;
+}
+
+/* NAV LEFT (logo + texto) */
+#portal-adm .adm-nav-left {
+    display: flex;
+    align-items: center;
+}
+
+/* Imagem do logo */
+#portal-adm .adm-logo-img {
+    width: 60px;
+    height: 60px;
+    margin-right: 10px;
+}
+
+/* Texto do logo */
+#portal-adm .adm-logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+#portal-adm .adm-nav-center {
+    display: flex;
+    gap: 30px;
+}
+
+#portal-adm .adm-nav-link {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    opacity: 0.85;
+    transition: 0.3s;
+}
+
+#portal-adm .adm-nav-link:hover,
+#portal-adm .adm-nav-link.active {
+    opacity: 1;
+    border-bottom: 2px solid white;
+    padding-bottom: 3px;
+}
+
+#portal-adm .adm-nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#portal-adm .adm-logout {
+    background-color: white;
+    color: #435ebe;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#portal-adm .adm-logout:hover {
+    background-color: #e8ecff;
+}
+
+/* =========================
+   LAYOUT
+   ========================= */
+
+#portal-adm .adm-layout {
+    display: flex;
+    height: calc(100vh - 70px);
+}
+
+/* =========================
+   SIDEBAR
+   ========================= */
+
+#portal-adm .adm-sidebar {
+    width: 240px;
+    background-color: #ffffff;
+    border-right: 1px solid #e6e9f0;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.03);
+}
+
+#portal-adm .adm-sidebar ul {
+    list-style: none;
+    margin: 0;
+    padding: 15px 0;
+}
+
+#portal-adm .adm-item {
+    padding: 14px 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+    border-left: 4px solid transparent;
+}
+
+#portal-adm .adm-item:hover {
+    background-color: #f0f3ff;
+}
+
+#portal-adm .adm-item.active {
+    background-color: #eef1ff;
+    border-left: 4px solid #435ebe;
+    font-weight: 600;
+}
+
+/* =========================
+   CONTENT
+   ========================= */
+
+#portal-adm .adm-content {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+#portal-adm .adm-page {
+    display: none;
+}
+
+#portal-adm .adm-page.active {
+    display: block;
+}
+
+/* =========================
+   CARDS
+   ========================= */
+
+#portal-adm .adm-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+#portal-adm .adm-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* =========================
+   DASHBOARD GRID
+   ========================= */
+
+#portal-adm .adm-dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+#portal-adm .adm-stat h3 {
+    margin: 0 0 10px 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: #7b8190;
+}
+
+#portal-adm .adm-number {
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0;
+}
+
+#portal-adm .adm-number.red {
+    color: #e74c3c;
+}
+
+#portal-adm .adm-number.yellow {
+    color: #f39c12;
+}
+
+/* =========================
+   TABLES
+   ========================= */
+
+#portal-adm .adm-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+#portal-adm .adm-table th {
+    text-align: left;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #888;
+    padding: 12px;
+    border-bottom: 2px solid #e6e9f0;
+}
+
+#portal-adm .adm-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+#portal-adm .adm-table tr:hover {
+    background-color: #f9faff;
+}
+
+/* =========================
+   PROGRESS BARS
+   ========================= */
+
+#portal-adm .progress {
+    background-color: #eef1f6;
+    border-radius: 30px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#portal-adm .progress-bar {
+    height: 22px;
+    text-align: center;
+    line-height: 22px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: width 0.5s ease;
+}
+
+#portal-adm .progress-bar.green {
+    background: linear-gradient(90deg, #2ecc71, #27ae60);
+    color: white;
+}
+
+#portal-adm .progress-bar.yellow {
+    background: linear-gradient(90deg, #f1c40f, #f39c12);
+    color: white;
+}
+
+#portal-adm .progress-bar.red {
+    background: linear-gradient(90deg, #e74c3c, #c0392b);
+    color: white;
+}
+
+/* =========================
+   STATUS LABELS
+   ========================= */
+
+#portal-adm .status {
+    font-weight: 600;
+}
+
+#portal-adm .status.ok {
+    color: #27ae60;
+}
+
+#portal-adm .status.error {
+    color: #e74c3c;
+}
+
+#portal-adm .status.warning {
+    color: #f39c12;
+}
+/* Dropdown container */
+.adm-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown content (escondido por padrão) */
+.adm-dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    min-width: 220px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-radius: 5px;
+    z-index: 100;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* Cada alerta */
+.adm-dropdown-content li {
+    list-style: none;
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Mostrar dropdown ao passar o mouse */
+.adm-dropdown:hover .adm-dropdown-content {
+    display: block;
+}
